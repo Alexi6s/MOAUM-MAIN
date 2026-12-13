@@ -1,0 +1,10 @@
+{
+  "name": "MOAUM",
+  "short_name": "MOAUM",
+  "description": "MOAUM student services and infrastructure portal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f4fb",
+  "theme_color": "#1E3A8A",
+  "icons": [{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

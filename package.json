@@ -1,0 +1,21 @@
+{
+  "name": "moaum",
+  "version": "3.7.1",
+  "private": true,
+  "type": "module",
+  "description": "MOAUM unified platform with integrated Site B off-site recovery vault and single-command local operations",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "seed:demo": "node scripts/seed-demo.js",
+    "restore-platform": "node scripts/restore-platform.js",
+    "admin:recover": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/recover-admin.ps1",
+    "migrate:real-ops": "node scripts/convert-to-real-operations.mjs"
+  },
+  "dependencies": {}
+}

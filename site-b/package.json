@@ -1,0 +1,16 @@
+{
+  "name": "moaum-off-site-site-b",
+  "version": "2.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Independent MOAUM Site B encrypted full and logical incremental recovery vault",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {}
+}

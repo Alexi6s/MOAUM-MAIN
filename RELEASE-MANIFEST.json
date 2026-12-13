@@ -1,0 +1,36 @@
+{
+  "product": "MOAUM University Infrastructure Resilience Platform",
+  "siteAVersion": "3.7.1",
+  "siteBVersion": "2.0.1",
+  "release": "MOAUM-v3.7.1-REPAIRED",
+  "nodeEngine": ">=22",
+  "buildRuntime": "Node.js 22.16.0",
+  "buildEnvironment": "Linux container",
+  "tests": {
+    "siteA": {
+      "passed": 63,
+      "failed": 0
+    },
+    "siteB": {
+      "passed": 10,
+      "failed": 0
+    },
+    "crossSiteMonitoringE2E": "passed"
+  },
+  "majorChanges": [
+    "Site A attaches MOAUM-MONITORING-SNAPSHOT-1 to off-site snapshots",
+    "Site A and backup engine share a monitoring snapshot provider",
+    "Authenticated Site A peer health endpoint for Site B heartbeat",
+    "Self-contained HTML network report with local charts and embedded telemetry",
+    "CSV and JSON data export from report; selected range respected",
+    "Site B 2.0.1 bundled for archived monitoring and searchable record inspection",
+    "Windows setup provisions a separate Site A health-channel credential"
+  ],
+  "notVerifiedOnTarget": [
+    "Windows PowerShell setup execution",
+    "Browser visual and keyboard acceptance on target machine",
+    "Production TLS/WireGuard/separate-host deployment",
+    "Site B-submitted Site A restore-request approval workflow"
+  ],
+  "secretsIncluded": false
+}

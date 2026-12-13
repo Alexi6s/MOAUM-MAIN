@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Accept staff invitation - MOAUM</title><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body><main class="login"><section class="login-card"><div class="brand"><div class="brand-logo">MOAUM</div><div><div class="brand-name">Staff invitation</div><div class="brand-sub">MOAUM Unified Platform</div></div></div>
+  <p class="muted small">Create your staff account using the single-use invitation link.</p>
+  <form id="accept-form" class="stack mt-2"><div id="accept-error" class="form-error hidden" role="alert"></div>
+    <div class="field"><label for="staff-name">Full name</label><input id="staff-name" name="fullName" maxlength="100" required autocomplete="name"></div>
+    <div class="field"><label for="staff-id">Staff ID (optional)</label><input id="staff-id" name="staffId" maxlength="40"></div>
+    <div class="field"><label for="staff-department">Department (optional)</label><input id="staff-department" name="department" maxlength="120"></div>
+    <div class="field"><label for="staff-title">Job title (optional)</label><input id="staff-title" name="title" maxlength="120"></div>
+    <div class="field"><label for="staff-password">Password</label><input id="staff-password" name="password" type="password" minlength="10" required autocomplete="new-password"><span class="hint">At least 10 characters, with letters and digits.</span></div>
+    <button class="btn primary block" type="submit">Create staff account</button>
+  </form></section></main><script type="module" src="/js/accept-invitation.js"></script></body></html>

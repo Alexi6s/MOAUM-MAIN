@@ -1,0 +1,17 @@
+services:
+  campusresilience:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      DATA_DIR: /app/data
+      # Mount a SECOND disk/NAS here to get a true off-site copy (3-2-1 rule):
+      # OFFSITE_BACKUP_DIR: /offsite
+    volumes:
+      - crdata:/app/data
+      # - /mnt/nas/campus-offsite:/offsite
+volumes:
+  crdata:
